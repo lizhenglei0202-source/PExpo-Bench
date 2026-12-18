@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+analysis_outputs/
+outputs/
+data/trajectories/
+data/judges/
+.DS_Store
